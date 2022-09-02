@@ -5,7 +5,9 @@ This is a collection of tutorials and useful information I've gathered along my 
 ## Setups
 
 ### IDEs
-* [[Install VSCode]]
+* [[Setup VSCode]]
+* [[Setup MatLab]]
+* [[Setup Visual Studio]]
 
 ### Languages
 
