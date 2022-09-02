@@ -1,7 +1,17 @@
 Language: R
 
-# Set Operations
+# Sets
 
+## Creating sets
+
+Example:
+
+```
+x <- c(1,2,5)
+y <- c(5,1,8,9)
+```
+
+## Operations
 `union(x,y)` 
 
 Union of the sets x and y
