@@ -14,6 +14,8 @@ Type the following command:
 
 `install.packages("languageserver")`
 
+Say _yes_ for everything.
+
 # Installing R on VSCode
 Download this extension for VSCode.
 
