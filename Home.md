@@ -13,3 +13,8 @@ This is a collection of tutorials and useful information I've gathered along my 
 
 * [[Setup Python]]
 * [[Setup R]]
+
+## Knowledge
+
+* [[Probability and Statistics]]
+
