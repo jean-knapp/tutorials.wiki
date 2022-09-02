@@ -4,5 +4,5 @@ This is a collection of tutorials and useful information I've gathered along my 
 
 ## Setups
 
-[[Setup Python]]
-[[Setup R]]
+* [[Setup Python]]
+* [[Setup R]]
