@@ -1,4 +1,4 @@
-### Download R for Windows
+Download R for Windows
 [https://cloud.r-project.org/](https://cloud.r-project.org/)
 
 Download this extension for VSCode.
