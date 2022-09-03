@@ -18,3 +18,7 @@ This is a collection of tutorials and useful information I've gathered along my 
 
 * [[Probability and Statistics]]
 
+# Video Recording
+
+* [[Setup OBS Studio]]
+
