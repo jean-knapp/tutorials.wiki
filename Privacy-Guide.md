@@ -80,7 +80,8 @@ Bitwarden is a robust password manager with options for desktop and mobile devic
 
 - **Account Creation**:
   - Create a Bitwarden account using a secure email, such as ProtonMail.
-  - Generate a master password with 32 characters, including letters, numbers, and symbols. This password should be the most complex and secure of all your passwords.
+  - Instead of a random string, choose a master password that is complex yet memorizable. Use a mix of letters, numbers, and symbols to form a phrase or a combination that you can remember. You must not have used this password anywhere else, and you can't use it in the future.
+  - Use the [Bitwarden Password Strength Tool](https://bitwarden.com/password-strength/) to ensure your password would take at least 3 years to crack, which is adequate for short-term security. Opt for a password that could take 10 years or more to crack for enhanced long-term security.
   - During setup, opt out of "check known data breaches" to prevent Bitwarden from comparing your password with compromised ones.
   - Set a master password hint that has no real relation to your password as an added security measure (e.g., hint: "Our anniversary's place").
 
