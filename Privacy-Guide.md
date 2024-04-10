@@ -65,6 +65,44 @@ For users who prefer a dark theme:
 
 With these settings, major corporations like Google and Apple should no longer be able to track your keystrokes through the keyboard application, significantly enhancing your privacy.
 
+# Passwords
+
+## Overview
+
+It is crucial to use a password manager for your digital security. This allows you to use uniquely generated passwords for each service without the need to memorize them all—except for your master password.
+
+## Recommended Tool: Bitwarden
+
+### Installation
+
+Bitwarden is a robust password manager with options for desktop and mobile devices:
+
+- **Desktop**: [Bitwarden for Desktop](https://github.com/bitwarden/clients)
+- **Mobile**: [Bitwarden for Android and iOS](https://github.com/bitwarden/mobile)
+
+### Account Setup
+
+- **Account Creation**:
+  - Create a Bitwarden account using a secure email, such as ProtonMail.
+  - Generate a master password with 32 characters, including letters, numbers, and symbols. This password should be the most complex and secure of all your passwords.
+  - During setup, opt out of "check known data breaches" to prevent Bitwarden from comparing your password with compromised ones.
+  - Set a master password hint that has no real relation to your password as an added security measure (e.g., hint: "Our anniversary's place").
+
+## Configuration
+
+### Account Security
+
+- Navigate to `Settings > Account Security`.
+- Do not enable "Unlock with biometrics". While convenient, biometrics can be bypassed under coercion. Instead, set up a PIN for regular access:
+  - Use a numeric PIN as a compromise between security and practicality.
+  - The app requires the master password after three incorrect PIN attempts, providing an extra layer of security.
+  - Ensure you have Bitwarden installed on multiple devices, enabling you to unlock one device using another if needed.
+
+## Finishing Up
+
+By implementing these practices, you enhance the security of your digital life. The use of a robust password manager like Bitwarden helps maintain strong, unique passwords for all your accounts, reducing the risk of security breaches. Remember, the strength of your security is determined not just by the software you use but by how you use it. Be diligent and update your security settings and passwords regularly.
+
+
 # Communication
 
 It's a misconception that apps like WhatsApp, Telegram, or Signal are secure simply because they offer end-to-end encryption. These apps link your phone number with other identifiable data such as your IP and contacts. To truly manage your privacy, it's recommended to handle communications via your own systems.
