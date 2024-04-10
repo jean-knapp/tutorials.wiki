@@ -8,8 +8,6 @@ This guide outlines basic security practices aimed at enhancing your privacy whe
 
 # Typing
 
-## Overview
-
 Using the default keyboards on Android or iOS devices compromises your privacy. These keyboards, akin to having a keylogger, transmit your typing data to companies like Google, Microsoft, and Apple. It's essential to start your privacy journey by switching to a FOSS keyboard.
 
 ## Recommended Keyboard: Florisboard
@@ -66,8 +64,6 @@ For users who prefer a dark theme:
 With these settings, major corporations like Google and Apple should no longer be able to track your keystrokes through the keyboard application, significantly enhancing your privacy.
 
 # Passwords
-
-## Overview
 
 It is crucial to use a password manager for your digital security. This allows you to use uniquely generated passwords for each service without the need to memorize them all—except for your master password.
 
