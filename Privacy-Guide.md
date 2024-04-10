@@ -1,5 +1,3 @@
-# Introduction
-
 This guide outlines basic security practices aimed at enhancing your privacy when using digital devices. An emphasis is placed on the importance of using Free and Open Source Software (FOSS), as it is not only free but also open for auditing, making it more secure than proprietary software.
 
 # Basic Security Rules
