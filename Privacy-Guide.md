@@ -67,21 +67,19 @@ For users who prefer a dark theme:
 
 With these settings, major corporations like Google and Apple should no longer be able to track your keystrokes through the keyboard application, significantly enhancing your privacy.
 
-## Communication
-
-### Overview
+# Communication
 
 It's a misconception that apps like WhatsApp, Telegram, or Signal are secure simply because they offer end-to-end encryption. These apps link your phone number with other identifiable data such as your IP and contacts. To truly manage your privacy, it's recommended to handle communications via your own systems.
 
-### Recommended Setup: Matrix and Element
+## Recommended Setup: Matrix and Element
 
-#### Matrix.org
+### Matrix.org
 
 Matrix is an open-source service that can be used as a backend for secure communications.
 
 - **Matrix GitHub**: [matrix-org](https://github.com/matrix-org)
 
-#### Element App
+### Element App
 
 Element, developed by New Vector Limited, serves as the frontend.
 
@@ -89,7 +87,7 @@ Element, developed by New Vector Limited, serves as the frontend.
   - Download Element from [element.io/download](https://element.io/download).
   - Install the application on your device.
 
-#### Account Creation
+### Account Creation
 
 - **Email Registration**:
   - Use a secure email service like ProtonMail for registration.
@@ -103,15 +101,15 @@ Element, developed by New Vector Limited, serves as the frontend.
   - Initially, you can use the matrix.org server.
   - **TODO**: Consider setting up a self-hosted server for greater control.
 
-### Configuration Settings
+## Configuration Settings
 
-#### General Settings
+### General Settings
 
 - After registration, access `Settings > General`.
 - Change your Display Name to something your peers can recognize without revealing personal information.
 - Remove any linked emails under "Emails and phone numbers" to sever ties between your email and your matrix credentials.
 
-#### Preferences
+### Preferences
 
 - Disable the following options to maintain privacy within your interactions:
   - `Show read receipts`
@@ -119,14 +117,14 @@ Element, developed by New Vector Limited, serves as the frontend.
   - `Show join and leave events`
   - `Show account events`
 
-#### Security and Privacy
+### Security and Privacy
 
 - Make the following adjustments in `Settings > Security and Privacy`:
   - Disable "Send analytics data".
   - Enable "Incognito Keyboard".
   - Enable "Prevent Screenshots of the application".
 
-#### Optional Adjustments
+### Optional Adjustments
 
 - **Markdown Formatting**:
   - Enable markdown formatting under `Settings > Preferences`.
@@ -134,7 +132,7 @@ Element, developed by New Vector Limited, serves as the frontend.
 - **Live Location Sharing**:
   - Enable "Live Location Sharing" under `Settings > Labs` for sharing your location securely when necessary.
 
-### Creating a Room
+## Creating a Room
 
 - **Room Setup**:
   - Create a room with a name that is identifiable to your peers but obscure to outsiders.
